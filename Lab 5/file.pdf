@@ -1,0 +1,6 @@
+In this experiment, Linear Regression was implemented using the Telecom Churn dataset to predict customer churn. The experiment was conducted in two stages: before and after applying additional data preprocessing.
+In the first experiment, the Linear Regression model was trained using the original cleaned dataset. In the second experiment, StandardScaler was applied to scale the input features before training the same model.
+The model performance was evaluated using four metrics: Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R² Score.
+The R² score before preprocessing was approximately 0.1692, and after preprocessing, it remained approximately 0.1692. The results show that StandardScaler had almost no impact on the predictive performance of the Linear Regression model.
+Therefore, it can be concluded that the model performance remained nearly unchanged after applying StandardScaler. This experiment demonstrates that feature scaling does not always lead to significant performance improvement in Linear Regression.
+
